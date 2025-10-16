@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post-Game Summary - Snake Game Wireframe</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+</head>
+<body>
+  <div class="wireframe-container">
+    <div class="wireframe-header">
+      <h1>Screen 3: Post-Game Summary</h1>
+      <p>Celebratory screen showing score, stats, achievements, and quick restart option.</p>
+    </div>
+
+    <div class="wf-modal">
+      <!-- Header -->
+      <h2 style="font-size: 32px; color: #666;">GAME OVER</h2>
+
+      <!-- Trophy Icon -->
+      <div class="wf-text-center mb-3">
+        <div class="wf-icon" style="width: 80px; height: 80px; font-size: 48px; margin: 0 auto; background: #fff3cd; border: 3px solid #ffc107;">
+          🎯
+        </div>
+      </div>
+
+      <!-- Score Section -->
+      <div class="wf-text-center mb-2">
+        <div class="wf-text-muted text-small">YOUR SCORE</div>
+      </div>
+      <div class="score-display">157</div>
+
+      <!-- New High Score Badge (conditional) -->
+      <div class="highlight mb-2">
+        ⭐ NEW HIGH SCORE! ⭐
+      </div>
+      <div class="wf-text-center wf-text-muted mb-3">
+        (Previous best: 142)
+      </div>
+
+      <hr class="wf-divider">
+
+      <!-- Stats Section -->
+      <div class="mb-3">
+        <div style="font-weight: 600; margin-bottom: 12px; color: #666;">📊 STATS</div>
+        <div class="wf-list">
+          <div class="wf-list-item" style="border: none; padding: 8px 0;">
+            <span>Improvement from last game</span>
+            <span style="color: #00c853; font-weight: 600;">+15</span>
+          </div>
+          <div class="wf-list-item" style="border: none; padding: 8px 0;">
+            <span>Global rank change</span>
+            <span style="color: #00d9ff; font-weight: 600;">↑12 to #47</span>
+          </div>
+          <div class="wf-list-item" style="border: none; padding: 8px 0;">
+            <span>Friends beaten</span>
+            <span style="color: #4a2c8f; font-weight: 600;">2 friends!</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="wf-divider">
+
+      <!-- Achievement Unlocked (conditional) -->
+      <div class="mb-3">
+        <div class="highlight" style="color: #ffc107;">
+          🎉 ACHIEVEMENT UNLOCKED!
+        </div>
+        <div class="wf-card mt-2" style="background: linear-gradient(135deg, #f0e5ff, #e8f9ff); border-color: #00d9ff;">
+          <div class="flex items-center gap-2">
+            <div class="wf-badge" style="width: 48px; height: 48px; font-size: 24px; margin: 0;">
+              🏆
+            </div>
+            <div>
+              <div style="font-weight: 600; font-size: 16px;">Century Club</div>
+              <div class="wf-text-muted text-small">Score 100+ in a single game</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="wf-divider">
+
+      <!-- Next Milestone -->
+      <div class="mb-4">
+        <div style="font-weight: 600; margin-bottom: 8px; color: #666;">NEXT MILESTONE</div>
+        <div class="wf-text-muted text-small mb-1">Dedicated: Play 10 games</div>
+        <div class="wf-progress">
+          <div class="wf-progress-bar" style="width: 80%;"></div>
+          <div class="wf-progress-label">8/10</div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <button class="wf-button primary" style="width: 100%; margin-bottom: 12px; font-size: 18px;">
+        PLAY AGAIN
+      </button>
+      <div class="flex gap-2">
+        <button class="wf-button ghost" style="flex: 1;">View Leaderboard</button>
+        <button class="wf-button ghost" style="flex: 1;">Share Score</button>
+      </div>
+    </div>
+
+    <div class="annotation">
+      <strong>Key Interactions:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Modal appears with scale + fade animation</li>
+        <li>Score counts up from 0 to 157 over 1 second</li>
+        <li>"NEW HIGH SCORE" appears with confetti particle effect</li>
+        <li>Achievement badge slides in from top with bounce animation</li>
+        <li>"Play Again" button auto-focused (press Enter to restart)</li>
+        <li>Pressing Space or Enter immediately restarts game</li>
+        <li>ESC closes modal and returns to landing/menu</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Conditional Display:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>"NEW HIGH SCORE" only shows if score exceeds personal best</li>
+        <li>Achievement section only shows if achievement unlocked this game</li>
+        <li>Stats section adapts based on login status (guest vs authenticated)</li>
+        <li>For guests: Show "Create account to save progress" prompt</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Responsive:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Desktop: Modal 480px width centered</li>
+        <li>Mobile: Modal fills screen width with 16px margins</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

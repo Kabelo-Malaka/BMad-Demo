@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile - Snake Game Wireframe</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+</head>
+<body>
+  <div class="wireframe-container">
+    <div class="wireframe-header">
+      <h1>Screen 6: User Profile</h1>
+      <p>Dashboard showing user stats, achievements, score history, and friend list.</p>
+    </div>
+
+    <div class="wf-screen" style="max-width: 1000px;">
+      <!-- Header -->
+      <div class="wf-header">
+        <button class="wf-button ghost" style="padding: 8px 16px;">← Back</button>
+        <h2 style="font-size: 24px; font-weight: 700;">PROFILE</h2>
+        <button class="wf-button ghost" style="padding: 8px 16px;">⚙ Edit</button>
+      </div>
+
+      <!-- Profile Header -->
+      <div class="wf-section" style="text-align: center; padding: 32px;">
+        <div class="wf-avatar" style="width: 80px; height: 80px; margin: 0 auto 16px;"></div>
+        <h2 style="font-size: 28px; font-weight: 700; margin-bottom: 4px;">AlexMaster</h2>
+        <p class="wf-text-muted">Joined Oct 2025</p>
+      </div>
+
+      <!-- Stat Cards Grid -->
+      <div class="wf-section">
+        <div class="wf-card-grid cols-3">
+          <div class="wf-stat-card">
+            <div class="label">Global Rank</div>
+            <div class="value" style="color: #4a2c8f;">#47</div>
+          </div>
+          <div class="wf-stat-card">
+            <div class="label">Friends Rank</div>
+            <div class="value" style="color: #00d9ff;">#2</div>
+          </div>
+          <div class="wf-stat-card">
+            <div class="label">Total Games</div>
+            <div class="value">127</div>
+          </div>
+        </div>
+
+        <div class="wf-card-grid cols-3 mt-2">
+          <div class="wf-stat-card">
+            <div class="label">Best Score</div>
+            <div class="value" style="color: #00c853;">287</div>
+          </div>
+          <div class="wf-stat-card">
+            <div class="label">Average Score</div>
+            <div class="value">142</div>
+          </div>
+          <div class="wf-stat-card">
+            <div class="label">Play Time</div>
+            <div class="value" style="font-size: 24px;">2.5hrs</div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="wf-divider" style="margin: 32px 16px;">
+
+      <!-- Achievements Section -->
+      <div class="wf-section">
+        <div class="flex justify-between items-center mb-3">
+          <h3 style="font-size: 20px; font-weight: 600;">ACHIEVEMENTS</h3>
+          <span class="wf-text-muted">5 of 7 unlocked</span>
+        </div>
+
+        <div class="flex gap-2" style="flex-wrap: wrap; justify-content: center;">
+          <div class="wf-badge">🏆</div>
+          <div class="wf-badge">⭐</div>
+          <div class="wf-badge">🎯</div>
+          <div class="wf-badge">👥</div>
+          <div class="wf-badge">💯</div>
+          <div class="wf-badge locked">?</div>
+          <div class="wf-badge locked">?</div>
+        </div>
+
+        <div class="wf-text-center mt-3">
+          <button class="wf-button ghost">View All Achievements</button>
+        </div>
+      </div>
+
+      <hr class="wf-divider" style="margin: 32px 16px;">
+
+      <!-- Recent Scores Graph -->
+      <div class="wf-section">
+        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 16px;">RECENT SCORES</h3>
+
+        <div class="wf-card" style="padding: 24px; background: #fafafa;">
+          <!-- Simple score graph visualization -->
+          <div style="position: relative; height: 200px; border-left: 2px solid #999; border-bottom: 2px solid #999; padding: 8px;">
+            <svg width="100%" height="100%" style="overflow: visible;">
+              <!-- Y-axis labels -->
+              <text x="-10" y="10" fill="#999" font-size="12" text-anchor="end">300</text>
+              <text x="-10" y="110" fill="#999" font-size="12" text-anchor="end">150</text>
+              <text x="-10" y="190" fill="#999" font-size="12" text-anchor="end">0</text>
+
+              <!-- Data points and line -->
+              <polyline points="5,150 50,140 95,130 140,120 185,100 230,95 275,90 320,110 365,105 410,100 455,85 500,80 545,75 590,90 635,85 680,70 725,65 770,60 815,75 860,70"
+                        fill="none" stroke="#4a2c8f" stroke-width="3"/>
+
+              <!-- Points -->
+              <circle cx="5" cy="150" r="4" fill="#4a2c8f"/>
+              <circle cx="50" cy="140" r="4" fill="#4a2c8f"/>
+              <circle cx="95" cy="130" r="4" fill="#4a2c8f"/>
+              <circle cx="860" cy="70" r="6" fill="#00d9ff"/> <!-- Latest point -->
+            </svg>
+          </div>
+          <p class="wf-text-center wf-text-muted text-small mt-2">Last 20 games</p>
+        </div>
+      </div>
+
+      <hr class="wf-divider" style="margin: 32px 16px;">
+
+      <!-- Friends Section -->
+      <div class="wf-section">
+        <div class="flex justify-between items-center mb-3">
+          <h3 style="font-size: 20px; font-weight: 600;">FRIENDS</h3>
+          <button class="wf-button ghost" style="padding: 8px 16px;">Manage Friends</button>
+        </div>
+
+        <div class="wf-list">
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">Sarah_Snake</div>
+                <div class="wf-text-muted text-small">Friend since Oct 2025</div>
+              </div>
+            </div>
+            <div class="wf-text-muted">Score: <span style="font-weight: 600; color: #333;">245</span></div>
+          </div>
+
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">ProGamer99</div>
+                <div class="wf-text-muted text-small">Friend since Oct 2025</div>
+              </div>
+            </div>
+            <div class="wf-text-muted">Score: <span style="font-weight: 600; color: #333;">234</span></div>
+          </div>
+
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">CasualPlayer</div>
+                <div class="wf-text-muted text-small">Friend since Sep 2025</div>
+              </div>
+            </div>
+            <div class="wf-text-muted">Score: <span style="font-weight: 600; color: #333;">156</span></div>
+          </div>
+        </div>
+
+        <div class="wf-text-center mt-3">
+          <button class="wf-button ghost">View All Friends (12)</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="annotation">
+      <strong>Key Interactions:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Edit button: Opens modal/page to change display name, avatar, email</li>
+        <li>Achievement badges: Clickable to view details</li>
+        <li>"View All Achievements": Navigates to achievements screen</li>
+        <li>"Manage Friends": Opens friend management screen</li>
+        <li>Score graph: Shows trend over last 20 games with hover tooltips</li>
+        <li>Friend list items: Clickable to view friend's profile</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Data Display:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Stats update in real-time when new games played</li>
+        <li>Ranks refresh when leaderboard position changes</li>
+        <li>Avatar: Shows OAuth profile picture if available, otherwise placeholder</li>
+        <li>Friend scores: Show friend's best score</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Responsive:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Desktop: 3-column stat cards, side-by-side sections</li>
+        <li>Tablet: 2-column stat cards, graph fills width</li>
+        <li>Mobile: Single column, scrollable badge row, simplified graph</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

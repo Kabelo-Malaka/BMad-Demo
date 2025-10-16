@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard View - Snake Game Wireframe</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+</head>
+<body>
+  <div class="wireframe-container">
+    <div class="wireframe-header">
+      <h1>Screen 4: Leaderboard View</h1>
+      <p>Competitive view showing global and friends-only rankings with real-time updates.</p>
+    </div>
+
+    <div class="wf-screen" style="max-width: 1000px;">
+      <!-- Header -->
+      <div class="wf-header">
+        <button class="wf-button ghost" style="padding: 8px 16px;">← Back</button>
+        <h2 style="font-size: 24px; font-weight: 700;">LEADERBOARD</h2>
+        <button class="wf-button ghost" style="padding: 8px 16px;">Profile</button>
+      </div>
+
+      <!-- Tab Switcher -->
+      <div class="wf-tabs" style="margin: 0 16px;">
+        <button class="wf-tab active">GLOBAL</button>
+        <button class="wf-tab">FRIENDS</button>
+      </div>
+
+      <!-- Your Rank Card -->
+      <div class="wf-section" style="background: linear-gradient(135deg, #00d9ff, #4a2c8f); color: white; margin: 16px;">
+        <div class="flex justify-between items-center">
+          <div>
+            <div style="font-size: 14px; opacity: 0.9;">YOUR RANK</div>
+            <div style="font-size: 36px; font-weight: 700;">#47</div>
+          </div>
+          <div class="wf-text-center">
+            <div style="font-size: 14px; opacity: 0.9;">YOUR SCORE</div>
+            <div style="font-size: 28px; font-weight: 600;">157</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leaderboard Table -->
+      <div class="wf-section">
+        <table class="wf-table">
+          <thead>
+            <tr>
+              <th style="width: 60px;">RANK</th>
+              <th>PLAYER</th>
+              <th style="text-align: right; width: 100px;">SCORE</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-size: 20px;">🥇 1</td>
+              <td><strong>AlexMaster</strong></td>
+              <td style="text-align: right; font-weight: 600;">287</td>
+            </tr>
+            <tr>
+              <td style="font-size: 20px;">🥈 2</td>
+              <td><strong>SnakeQueen</strong></td>
+              <td style="text-align: right; font-weight: 600;">256</td>
+            </tr>
+            <tr>
+              <td style="font-size: 20px;">🥉 3</td>
+              <td><strong>ProGamer99</strong></td>
+              <td style="text-align: right; font-weight: 600;">234</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>FastFingers</td>
+              <td style="text-align: right;">221</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>RetroGamer</td>
+              <td style="text-align: right;">218</td>
+            </tr>
+            <tr>
+              <td colspan="3" style="text-align: center; color: #999; padding: 20px;">
+                ... (ranks 6-44) ...
+              </td>
+            </tr>
+            <tr>
+              <td>45</td>
+              <td>JaneDoe</td>
+              <td style="text-align: right;">158</td>
+            </tr>
+            <tr>
+              <td>46</td>
+              <td>SpeedRunner</td>
+              <td style="text-align: right;">157</td>
+            </tr>
+            <tr class="highlight">
+              <td style="font-size: 18px;">▶ 47</td>
+              <td><strong>YOU</strong></td>
+              <td style="text-align: right; font-weight: 600;">157</td>
+            </tr>
+            <tr>
+              <td>48</td>
+              <td>CasualPlayer</td>
+              <td style="text-align: right;">156</td>
+            </tr>
+            <tr>
+              <td>49</td>
+              <td>SnakeFan</td>
+              <td style="text-align: right;">155</td>
+            </tr>
+            <tr>
+              <td>50</td>
+              <td>Gamer2025</td>
+              <td style="text-align: right;">154</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="wf-text-center mt-3">
+          <button class="wf-button ghost">Load More</button>
+        </div>
+
+        <div class="wf-text-center mt-2 wf-text-muted text-small">
+          Last updated: 2 seconds ago 🔄
+        </div>
+      </div>
+
+      <!-- Friends Tab Empty State (hidden when Global active) -->
+      <div class="wf-section" style="display: none; text-align: center; padding: 60px 20px;">
+        <div class="wf-icon" style="width: 80px; height: 80px; font-size: 48px; margin: 0 auto 20px; background: #f0f0f0;">
+          👥
+        </div>
+        <h3 class="mb-2">No friends added yet!</h3>
+        <p class="wf-text-muted mb-3">
+          Add friends to compete on a private leaderboard<br>
+          and see how you stack up.
+        </p>
+        <button class="wf-button primary">Find Friends</button>
+      </div>
+    </div>
+
+    <div class="annotation">
+      <strong>Key Interactions:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Tab switcher: Smooth transition when switching between Global/Friends</li>
+        <li>User's rank card: Sticky position (stays visible while scrolling)</li>
+        <li>User's entry in table: Highlighted with cyan background and border</li>
+        <li>Leaderboard auto-refreshes every 30 seconds</li>
+        <li>Smooth scroll animation when user's rank changes</li>
+        <li>Keyboard shortcuts: G for Global, F for Friends</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Real-time Updates:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>New scores appear with slide-in animation</li>
+        <li>Rank changes highlighted briefly (flash cyan background)</li>
+        <li>WebSocket connection for live updates</li>
+        <li>"Last updated" timestamp shows freshness</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Responsive:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Desktop: Full table width with all columns</li>
+        <li>Tablet: Condense spacing, smaller fonts</li>
+        <li>Mobile: Reduce to top 50, stack rank+name on left, score on right</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

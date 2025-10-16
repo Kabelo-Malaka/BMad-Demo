@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Authentication Screens - Snake Game Wireframe</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+</head>
+<body>
+  <div class="wireframe-container">
+    <div class="wireframe-header">
+      <h1>Screen 5: Authentication Screens</h1>
+      <p>Login and Registration forms with social OAuth options.</p>
+    </div>
+
+    <!-- Registration Screen -->
+    <div class="wf-screen" style="max-width: 600px; margin-bottom: 60px;">
+      <div class="wf-header">
+        <button class="wf-button ghost" style="padding: 8px 16px;">← Back</button>
+        <div></div>
+        <div></div>
+      </div>
+
+      <div class="wf-section" style="padding: 40px;">
+        <h2 class="wf-text-center mb-2" style="font-size: 32px;">CREATE ACCOUNT</h2>
+        <p class="wf-text-center wf-text-muted mb-4">Save your progress to the cloud</p>
+
+        <!-- Social Login Buttons -->
+        <div class="mb-3">
+          <button class="wf-button" style="width: 100%; margin-bottom: 12px; background: white; border: 2px solid #ddd; color: #333; text-align: left; padding-left: 20px;">
+            <span style="color: #4285f4; margin-right: 12px;">🔷</span> Sign up with Google
+          </button>
+          <button class="wf-button" style="width: 100%; background: #24292e; border: 2px solid #24292e; color: white; text-align: left; padding-left: 20px;">
+            <span style="margin-right: 12px;">🐙</span> Sign up with GitHub
+          </button>
+        </div>
+
+        <!-- Divider -->
+        <div class="wf-text-center wf-text-muted mb-3" style="position: relative;">
+          <hr style="position: absolute; width: 100%; top: 50%; border-color: #e0e0e0;">
+          <span style="background: white; padding: 0 16px; position: relative; z-index: 1;">or</span>
+        </div>
+
+        <!-- Email/Password Form -->
+        <form>
+          <div class="wf-form-group">
+            <label class="wf-label" for="displayName">Display Name</label>
+            <input type="text" id="displayName" class="wf-input" placeholder="Enter your display name">
+          </div>
+
+          <div class="wf-form-group">
+            <label class="wf-label" for="email">Email</label>
+            <input type="email" id="email" class="wf-input" placeholder="you@example.com">
+          </div>
+
+          <div class="wf-form-group">
+            <label class="wf-label" for="password">Password</label>
+            <div style="position: relative;">
+              <input type="password" id="password" class="wf-input" placeholder="••••••••">
+              <button type="button" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; font-size: 18px;">👁</button>
+            </div>
+            <div class="wf-text-muted text-small mt-1">At least 8 characters</div>
+          </div>
+
+          <div class="wf-form-group">
+            <div class="wf-checkbox">
+              <input type="checkbox" id="terms">
+              <label for="terms" style="font-weight: normal; margin: 0;">
+                I agree to <a href="#" style="color: #4a2c8f;">Terms</a> and <a href="#" style="color: #4a2c8f;">Privacy Policy</a>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="wf-button primary" style="width: 100%; margin-top: 8px;">
+            CREATE ACCOUNT
+          </button>
+        </form>
+
+        <p class="wf-text-center wf-text-muted mt-3">
+          Already have an account? <a href="#" style="color: #4a2c8f; font-weight: 600;">Sign In</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div class="wf-screen" style="max-width: 600px;">
+      <div class="wf-header">
+        <button class="wf-button ghost" style="padding: 8px 16px;">← Back</button>
+        <div></div>
+        <div></div>
+      </div>
+
+      <div class="wf-section" style="padding: 40px;">
+        <h2 class="wf-text-center mb-2" style="font-size: 32px;">WELCOME BACK</h2>
+        <p class="wf-text-center wf-text-muted mb-4">Sign in to access your stats</p>
+
+        <!-- Social Login Buttons -->
+        <div class="mb-3">
+          <button class="wf-button" style="width: 100%; margin-bottom: 12px; background: white; border: 2px solid #ddd; color: #333; text-align: left; padding-left: 20px;">
+            <span style="color: #4285f4; margin-right: 12px;">🔷</span> Sign in with Google
+          </button>
+          <button class="wf-button" style="width: 100%; background: #24292e; border: 2px solid #24292e; color: white; text-align: left; padding-left: 20px;">
+            <span style="margin-right: 12px;">🐙</span> Sign in with GitHub
+          </button>
+        </div>
+
+        <!-- Divider -->
+        <div class="wf-text-center wf-text-muted mb-3" style="position: relative;">
+          <hr style="position: absolute; width: 100%; top: 50%; border-color: #e0e0e0;">
+          <span style="background: white; padding: 0 16px; position: relative; z-index: 1;">or</span>
+        </div>
+
+        <!-- Email/Password Form -->
+        <form>
+          <div class="wf-form-group">
+            <label class="wf-label" for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" class="wf-input" placeholder="you@example.com">
+          </div>
+
+          <div class="wf-form-group">
+            <label class="wf-label" for="loginPassword">Password</label>
+            <div style="position: relative;">
+              <input type="password" id="loginPassword" class="wf-input" placeholder="••••••••">
+              <button type="button" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; font-size: 18px;">👁</button>
+            </div>
+          </div>
+
+          <div class="wf-form-group flex justify-between items-center">
+            <div class="wf-checkbox">
+              <input type="checkbox" id="remember">
+              <label for="remember" style="font-weight: normal; margin: 0;">Remember me</label>
+            </div>
+            <a href="#" style="color: #4a2c8f; font-size: 14px; font-weight: 600;">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="wf-button primary" style="width: 100%; margin-top: 8px;">
+            SIGN IN
+          </button>
+        </form>
+
+        <p class="wf-text-center wf-text-muted mt-3">
+          Don't have an account? <a href="#" style="color: #4a2c8f; font-weight: 600;">Create Account</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="annotation">
+      <strong>Key Interactions:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Social login buttons: Prominent placement, open OAuth in popup</li>
+        <li>Real-time validation: Email format, password strength</li>
+        <li>Show/hide password: Toggle button with eye icon</li>
+        <li>Form errors: Red border + error message below field</li>
+        <li>Submit button: Disabled until form valid, loading state during submission</li>
+        <li>All fields keyboard accessible with proper tab order</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Form Validation:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Email: Valid email format required</li>
+        <li>Password: Minimum 8 characters, shown in helper text</li>
+        <li>Display name: 3-20 characters</li>
+        <li>Terms checkbox: Required before account creation</li>
+        <li>Errors appear on blur, not on every keystroke</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Security:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>JWT tokens stored in httpOnly cookies (preferred) or secure localStorage</li>
+        <li>Password never sent in plain text (HTTPS only)</li>
+        <li>CSRF protection on all auth endpoints</li>
+        <li>Rate limiting on login attempts</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

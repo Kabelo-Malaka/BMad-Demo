@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game - Interactive Wireframes</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+  <style>
+    .wireframe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .wireframe-link {
+      border: 2px solid #ddd;
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.2s;
+      border-radius: 8px;
+      background: white;
+    }
+
+    .wireframe-link:hover {
+      border-color: #4a2c8f;
+      transform: translateY(-4px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    .wireframe-link h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #4a2c8f;
+    }
+
+    .wireframe-link p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .wireframe-link .screen-number {
+      display: inline-block;
+      background: #4a2c8f;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .intro-section {
+      background: linear-gradient(135deg, #4a2c8f, #00d9ff);
+      color: white;
+      padding: 48px;
+      border-radius: 12px;
+      margin-bottom: 32px;
+    }
+
+    .intro-section h1 {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    .intro-section p {
+      font-size: 18px;
+      opacity: 0.9;
+      margin-bottom: 8px;
+    }
+
+    .stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+
+    .stat-item {
+      background: rgba(255,255,255,0.2);
+      padding: 16px 24px;
+      border-radius: 8px;
+    }
+
+    .stat-item .value {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .stat-item .label {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="wireframe-container">
+    <!-- Hero Section -->
+    <div class="intro-section">
+      <h1>🎮 Snake Game Wireframes</h1>
+      <p>Interactive HTML wireframes for Snake Game MVP</p>
+      <p style="font-size: 16px;">Based on PRD v1.0 and UX Design Specification v1.0</p>
+
+      <div class="stats">
+        <div class="stat-item">
+          <div class="value">8</div>
+          <div class="label">Core Screens</div>
+        </div>
+        <div class="stat-item">
+          <div class="value">4</div>
+          <div class="label">Epic Coverage</div>
+        </div>
+        <div class="stat-item">
+          <div class="value">100%</div>
+          <div class="label">Responsive</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overview -->
+    <div class="wf-section" style="background: #f9f9f9; margin-bottom: 32px;">
+      <h2 style="font-size: 24px; font-weight: 600; margin-bottom: 16px;">About These Wireframes</h2>
+      <p style="margin-bottom: 12px;">
+        These interactive HTML wireframes provide visual representations of all core screens in the Snake Game application.
+        Each wireframe includes detailed annotations about interactions, responsive behavior, and implementation notes.
+      </p>
+      <p style="margin-bottom: 12px;">
+        <strong>How to use:</strong> Click any screen below to view the full wireframe. Each page includes:
+      </p>
+      <ul style="margin-left: 24px; color: #666;">
+        <li>Visual layout with proper spacing and hierarchy</li>
+        <li>Interaction notes and behavior details</li>
+        <li>Responsive design specifications</li>
+        <li>State variations and conditional displays</li>
+      </ul>
+    </div>
+
+    <!-- Wireframe Navigation Grid -->
+    <h2 style="font-size: 28px; font-weight: 600; margin-bottom: 8px;">Browse Wireframes</h2>
+    <p style="color: #666; margin-bottom: 24px;">Click any screen to view detailed wireframe</p>
+
+    <div class="wireframe-grid">
+      <!-- Screen 1 -->
+      <a href="01-landing-page.html" class="wireframe-link">
+        <div class="screen-number">Screen 1</div>
+        <h3>Landing Page</h3>
+        <p>Entry point with instant play CTA, feature showcase, and leaderboard preview. Optimized for conversion and quick game start.</p>
+      </a>
+
+      <!-- Screen 2 -->
+      <a href="02-gameplay-view.html" class="wireframe-link">
+        <div class="screen-number">Screen 2</div>
+        <h3>Gameplay View</h3>
+        <p>Core game experience with minimal UI, score display, and 600x600px canvas. Includes first-time player hints and controls.</p>
+      </a>
+
+      <!-- Screen 3 -->
+      <a href="03-post-game-summary.html" class="wireframe-link">
+        <div class="screen-number">Screen 3</div>
+        <h3>Post-Game Summary</h3>
+        <p>Celebratory modal showing score, stats, achievement unlocks, and improvement tracking. Quick restart option for retention.</p>
+      </a>
+
+      <!-- Screen 4 -->
+      <a href="04-leaderboard-view.html" class="wireframe-link">
+        <div class="screen-number">Screen 4</div>
+        <h3>Leaderboard View</h3>
+        <p>Competitive rankings with Global/Friends tabs, real-time updates, and highlighted user position. Auto-refresh every 30s.</p>
+      </a>
+
+      <!-- Screen 5 -->
+      <a href="05-authentication.html" class="wireframe-link">
+        <div class="screen-number">Screen 5</div>
+        <h3>Authentication Screens</h3>
+        <p>Login and registration forms with social OAuth (Google, GitHub). Real-time validation and error handling.</p>
+      </a>
+
+      <!-- Screen 6 -->
+      <a href="06-user-profile.html" class="wireframe-link">
+        <div class="screen-number">Screen 6</div>
+        <h3>User Profile</h3>
+        <p>Personal dashboard with stats, achievements, score graph, and friend list. Shows progress and engagement metrics.</p>
+      </a>
+
+      <!-- Screen 7 -->
+      <a href="07-friend-management.html" class="wireframe-link">
+        <div class="screen-number">Screen 7</div>
+        <h3>Friend Management</h3>
+        <p>Search and add friends, manage pending requests, view friend list. Real-time search with debounced results.</p>
+      </a>
+
+      <!-- Screen 8 -->
+      <a href="08-achievements.html" class="wireframe-link">
+        <div class="screen-number">Screen 8</div>
+        <h3>Achievements Screen</h3>
+        <p>View all achievements with unlocked, in-progress, and locked states. Progress tracking and milestone visibility.</p>
+      </a>
+    </div>
+
+    <hr class="wf-divider" style="margin: 64px 0 32px;">
+
+    <!-- Implementation Notes -->
+    <div class="wf-section" style="background: #fff3cd; border-left: 4px solid #ffc107;">
+      <h2 style="font-size: 20px; font-weight: 600; margin-bottom: 16px;">Implementation Priority</h2>
+
+      <div style="margin-bottom: 16px;">
+        <strong style="color: #4a2c8f;">Phase 1: Core Experience (Epic 1)</strong>
+        <ul style="margin-left: 24px; margin-top: 8px; color: #666;">
+          <li>Screen 2: Gameplay View (highest priority)</li>
+          <li>Screen 3: Post-Game Summary</li>
+          <li>Screen 1: Landing Page</li>
+        </ul>
+      </div>
+
+      <div style="margin-bottom: 16px;">
+        <strong style="color: #4a2c8f;">Phase 2: Authentication (Epic 2)</strong>
+        <ul style="margin-left: 24px; margin-top: 8px; color: #666;">
+          <li>Screen 5: Authentication Screens</li>
+        </ul>
+      </div>
+
+      <div style="margin-bottom: 16px;">
+        <strong style="color: #4a2c8f;">Phase 3: Social Features (Epic 3)</strong>
+        <ul style="margin-left: 24px; margin-top: 8px; color: #666;">
+          <li>Screen 4: Leaderboard View</li>
+          <li>Screen 7: Friend Management</li>
+        </ul>
+      </div>
+
+      <div>
+        <strong style="color: #4a2c8f;">Phase 4: Progression (Epic 4)</strong>
+        <ul style="margin-left: 24px; margin-top: 8px; color: #666;">
+          <li>Screen 6: User Profile</li>
+          <li>Screen 8: Achievements Screen</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Design System Reference -->
+    <div class="wf-section" style="margin-top: 32px;">
+      <h2 style="font-size: 20px; font-weight: 600; margin-bottom: 16px;">Design System Quick Reference</h2>
+
+      <div class="wf-card-grid cols-3">
+        <div class="wf-card">
+          <h4 style="font-weight: 600; margin-bottom: 12px;">Colors</h4>
+          <div style="display: flex; gap: 8px; margin-bottom: 8px;">
+            <div style="width: 40px; height: 40px; background: #4a2c8f; border-radius: 4px;" title="Primary Purple"></div>
+            <div style="width: 40px; height: 40px; background: #00d9ff; border-radius: 4px;" title="Accent Cyan"></div>
+            <div style="width: 40px; height: 40px; background: #00c853; border-radius: 4px;" title="Success Green"></div>
+          </div>
+          <p class="text-small wf-text-muted">Primary Purple, Accent Cyan, Success Green</p>
+        </div>
+
+        <div class="wf-card">
+          <h4 style="font-weight: 600; margin-bottom: 12px;">Typography</h4>
+          <p style="font-family: 'Inter', sans-serif; margin-bottom: 4px;">Inter (Primary)</p>
+          <p style="font-family: 'Courier New', monospace; margin-bottom: 4px;">Courier (Scores)</p>
+          <p class="text-small wf-text-muted">System font fallbacks included</p>
+        </div>
+
+        <div class="wf-card">
+          <h4 style="font-weight: 600; margin-bottom: 12px;">Spacing</h4>
+          <p class="text-small" style="margin-bottom: 4px;">xs: 4px • sm: 8px • md: 16px</p>
+          <p class="text-small" style="margin-bottom: 4px;">lg: 24px • xl: 32px • 2xl: 48px</p>
+          <p class="text-small wf-text-muted">8px grid system</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <hr class="wf-divider" style="margin: 64px 0 32px;">
+    <div class="wf-text-center wf-text-muted">
+      <p style="margin-bottom: 8px;">Snake Game - Interactive Wireframes</p>
+      <p style="font-size: 14px;">Created: 2025-10-03 • Based on PRD v1.0 & UX Design Spec v1.0</p>
+      <p style="font-size: 14px; margin-top: 16px;">
+        <a href="../ux-design-spec.md" style="color: #4a2c8f; font-weight: 600;">View Full UX Specification →</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

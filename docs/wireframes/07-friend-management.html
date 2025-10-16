@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friend Management - Snake Game Wireframe</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+</head>
+<body>
+  <div class="wireframe-container">
+    <div class="wireframe-header">
+      <h1>Screen 7: Friend Management</h1>
+      <p>Search for and add friends, manage pending requests, and view friend list.</p>
+    </div>
+
+    <div class="wf-screen" style="max-width: 800px;">
+      <!-- Header -->
+      <div class="wf-header">
+        <button class="wf-button ghost" style="padding: 8px 16px;">← Back</button>
+        <h2 style="font-size: 24px; font-weight: 700;">FRIENDS</h2>
+        <div></div>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="wf-section">
+        <div class="wf-form-group">
+          <div style="position: relative;">
+            <span style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); font-size: 18px;">🔍</span>
+            <input
+              type="text"
+              class="wf-input"
+              placeholder="Search for friends by username..."
+              style="padding-left: 44px;"
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Search Results (shown when typing) -->
+      <div class="wf-section" style="background: #f9f9f9;">
+        <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 12px; color: #666;">SEARCH RESULTS</h3>
+        <div class="wf-list">
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">NewPlayer2025</div>
+                <div class="wf-text-muted text-small">Score: 145</div>
+              </div>
+            </div>
+            <button class="wf-button secondary" style="padding: 8px 20px;">Add Friend</button>
+          </div>
+
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">SnakeMaster</div>
+                <div class="wf-text-muted text-small">Score: 289</div>
+              </div>
+            </div>
+            <button class="wf-button secondary" style="padding: 8px 20px;">Add Friend</button>
+          </div>
+
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">RetroFan</div>
+                <div class="wf-text-muted text-small">Score: 178</div>
+              </div>
+            </div>
+            <button class="wf-button ghost" style="padding: 8px 20px;" disabled>Request Sent</button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="wf-divider" style="margin: 32px 16px;">
+
+      <!-- Pending Requests -->
+      <div class="wf-section">
+        <div class="flex justify-between items-center mb-3">
+          <h3 style="font-size: 18px; font-weight: 600;">PENDING REQUESTS</h3>
+          <span class="wf-text-muted" style="background: #ff3d6e; color: white; padding: 2px 8px; border-radius: 12px; font-size: 12px; font-weight: 600;">2</span>
+        </div>
+
+        <div class="wf-list">
+          <div class="wf-list-item" style="background: #fff3cd; border-color: #ffc107;">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">JaneDoe</div>
+                <div class="wf-text-muted text-small">wants to be friends</div>
+              </div>
+            </div>
+            <div class="flex gap-1">
+              <button class="wf-button primary" style="padding: 8px 20px;">Accept</button>
+              <button class="wf-button ghost" style="padding: 8px 20px;">Decline</button>
+            </div>
+          </div>
+
+          <div class="wf-list-item" style="background: #fff3cd; border-color: #ffc107;">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">FastRunner</div>
+                <div class="wf-text-muted text-small">wants to be friends</div>
+              </div>
+            </div>
+            <div class="flex gap-1">
+              <button class="wf-button primary" style="padding: 8px 20px;">Accept</button>
+              <button class="wf-button ghost" style="padding: 8px 20px;">Decline</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="wf-divider" style="margin: 32px 16px;">
+
+      <!-- Friends List -->
+      <div class="wf-section">
+        <div class="flex justify-between items-center mb-3">
+          <h3 style="font-size: 18px; font-weight: 600;">MY FRIENDS</h3>
+          <span class="wf-text-muted">12 friends</span>
+        </div>
+
+        <div class="wf-list">
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">Sarah_Snake</div>
+                <div class="wf-text-muted text-small">Friend since Oct 2025 • Score: 245</div>
+              </div>
+            </div>
+            <button class="wf-button ghost" style="padding: 8px 16px; color: #d32f2f; border-color: #d32f2f;">Remove</button>
+          </div>
+
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">ProGamer99</div>
+                <div class="wf-text-muted text-small">Friend since Oct 2025 • Score: 234</div>
+              </div>
+            </div>
+            <button class="wf-button ghost" style="padding: 8px 16px; color: #d32f2f; border-color: #d32f2f;">Remove</button>
+          </div>
+
+          <div class="wf-list-item">
+            <div class="flex items-center gap-2">
+              <div class="wf-avatar" style="width: 40px; height: 40px; margin: 0;"></div>
+              <div>
+                <div style="font-weight: 600;">CasualPlayer</div>
+                <div class="wf-text-muted text-small">Friend since Sep 2025 • Score: 156</div>
+              </div>
+            </div>
+            <button class="wf-button ghost" style="padding: 8px 16px; color: #d32f2f; border-color: #d32f2f;">Remove</button>
+          </div>
+
+          <div class="wf-list-item" style="background: #f9f9f9; border: 1px dashed #ccc;">
+            <div class="wf-text-center wf-text-muted" style="flex: 1;">
+              ... and 9 more friends
+            </div>
+          </div>
+        </div>
+
+        <div class="wf-text-center mt-3">
+          <button class="wf-button ghost">Load More</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="annotation">
+      <strong>Key Interactions:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Search: Real-time results (debounced 300ms after typing stops)</li>
+        <li>"Add Friend" → "Request Sent" state change (button disabled)</li>
+        <li>Accept request: Friend moved to "My Friends" list with animation</li>
+        <li>Decline request: Confirmation dialog before removing</li>
+        <li>Remove friend: Confirmation dialog with warning</li>
+        <li>Toast notifications for all friend actions</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Toast Notifications:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>"Friend request sent to [Name]"</li>
+        <li>"You are now friends with [Name]"</li>
+        <li>"Friend request declined"</li>
+        <li>"[Name] has been removed from your friends"</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Empty States:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>No search results: "No users found matching '[query]'"</li>
+        <li>No pending requests: Section hidden or shows "No pending requests"</li>
+        <li>No friends: "You haven't added any friends yet. Search above to get started!"</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Confirmation Dialogs:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Remove friend: "Are you sure you want to remove [Name] from your friends? They will be able to send you another friend request."</li>
+        <li>Buttons: "Remove Friend" (primary danger) / "Cancel" (ghost)</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

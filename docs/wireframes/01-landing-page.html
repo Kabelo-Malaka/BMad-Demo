@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page - Snake Game Wireframe</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+</head>
+<body>
+  <div class="wireframe-container">
+    <div class="wireframe-header">
+      <h1>Screen 1: Landing Page</h1>
+      <p>Entry point for new and returning users. Emphasizes instant play with optional account creation.</p>
+    </div>
+
+    <div class="wf-screen" style="max-width: 1200px;">
+      <!-- Header -->
+      <div class="wf-header">
+        <div style="font-size: 24px; font-weight: 700; color: #4a2c8f;">🎮 SNAKE</div>
+        <div class="wf-nav">
+          <button class="wf-button ghost">Sign In</button>
+          <button class="wf-button secondary">Register</button>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <div class="wf-hero">
+        <h1>🎮 SNAKE</h1>
+        <p>Classic game, modern twist</p>
+        <button class="wf-button primary" style="font-size: 18px; padding: 16px 48px;">PLAY NOW</button>
+        <p class="wf-text-muted mt-2">or play as guest</p>
+      </div>
+
+      <hr class="wf-divider">
+
+      <!-- Feature Cards -->
+      <div class="wf-section">
+        <div class="wf-card-grid cols-3">
+          <div class="wf-card wf-text-center">
+            <div class="wf-icon" style="margin: 0 auto 16px;">🏆</div>
+            <h3 class="mb-2">Leaderboards</h3>
+            <p class="wf-text-muted">Compete globally and with friends</p>
+          </div>
+          <div class="wf-card wf-text-center">
+            <div class="wf-icon" style="margin: 0 auto 16px;">👥</div>
+            <h3 class="mb-2">Play with Friends</h3>
+            <p class="wf-text-muted">Add friends and track your rankings</p>
+          </div>
+          <div class="wf-card wf-text-center">
+            <div class="wf-icon" style="margin: 0 auto 16px;">🎯</div>
+            <h3 class="mb-2">Unlock Badges</h3>
+            <p class="wf-text-muted">Earn achievements for milestones</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="wf-divider">
+
+      <!-- Leaderboard Preview -->
+      <div class="wf-section">
+        <h2 class="wf-text-center mb-3">TOP PLAYERS TODAY</h2>
+        <table class="wf-table">
+          <tbody>
+            <tr>
+              <td style="font-size: 20px;">🥇 1</td>
+              <td><strong>Alex_Master</strong></td>
+              <td style="text-align: right;"><strong>287 pts</strong></td>
+            </tr>
+            <tr>
+              <td style="font-size: 20px;">🥈 2</td>
+              <td><strong>SnakeQueen</strong></td>
+              <td style="text-align: right;"><strong>256 pts</strong></td>
+            </tr>
+            <tr>
+              <td style="font-size: 20px;">🥉 3</td>
+              <td><strong>ProGamer99</strong></td>
+              <td style="text-align: right;"><strong>234 pts</strong></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>FastFingers</td>
+              <td style="text-align: right;">221 pts</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>RetroGamer</td>
+              <td style="text-align: right;">218 pts</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="wf-text-center mt-3">
+          <button class="wf-button ghost">View Full Leaderboard</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="annotation">
+      <strong>Key Interactions:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>"PLAY NOW" button starts game immediately (no registration required)</li>
+        <li>Feature cards have subtle hover lift effect</li>
+        <li>Leaderboard preview auto-scrolls through top 10 every 3 seconds</li>
+        <li>Sign In/Register in header for returning users</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Responsive Behavior:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Desktop: Three-column feature cards, full leaderboard preview</li>
+        <li>Tablet: Two-column feature cards</li>
+        <li>Mobile: Single column, show only top 3 in leaderboard preview</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

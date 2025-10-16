@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gameplay View - Snake Game Wireframe</title>
+  <link rel="stylesheet" href="wireframe-styles.css">
+</head>
+<body>
+  <div class="wireframe-container">
+    <div class="wireframe-header">
+      <h1>Screen 2: Gameplay View</h1>
+      <p>Core game experience with minimal UI. Focus on the game canvas with essential score display.</p>
+    </div>
+
+    <div class="wf-screen" style="max-width: 900px;">
+      <!-- Minimal Header -->
+      <div class="wf-header">
+        <button class="wf-button ghost" style="padding: 8px 16px;">☰ Menu</button>
+        <button class="wf-button ghost" style="padding: 8px 16px;">Profile ▼</button>
+      </div>
+
+      <!-- Score Display -->
+      <div class="wf-score">
+        <span class="best">BEST: 127</span>
+        <span class="current">SCORE: 034</span>
+      </div>
+
+      <!-- Game Canvas -->
+      <div class="wf-canvas">
+        <div class="wf-grid">
+          <!-- Snake visualization -->
+          <div style="grid-column: 8; grid-row: 10; background: #00cc6a;"></div>
+          <div style="grid-column: 9; grid-row: 10; background: #00ff88;"></div>
+          <div style="grid-column: 10; grid-row: 10; background: #00ff88;"></div>
+          <div style="grid-column: 11; grid-row: 10; background: #00ff88;"></div>
+          <!-- Food visualization -->
+          <div style="grid-column: 15; grid-row: 7; background: #ff3d6e; border-radius: 50%;"></div>
+        </div>
+      </div>
+
+      <!-- Control Hint -->
+      <div class="wf-text-center mt-3 wf-text-muted">
+        ↑ ← ↓ → or WASD to move
+      </div>
+
+      <!-- First-time hint overlay (only shown once) -->
+      <div class="wf-section" style="margin-top: 40px; background: #fff3cd; border-color: #ffc107;">
+        <div class="wf-text-center">
+          <h3 class="mb-2">First-Time Hint Overlay</h3>
+          <p class="mb-2">Use arrow keys or WASD to move</p>
+          <p class="mb-2">Eat red food to grow</p>
+          <p class="mb-3">Don't hit walls or yourself!</p>
+          <button class="wf-button primary">Got it!</button>
+          <p class="wf-text-muted text-small mt-2">(Auto-dismisses after 2 seconds)</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="annotation">
+      <strong>Key Interactions:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Arrow keys or WASD control snake direction</li>
+        <li>Snake moves continuously at consistent speed (150ms per cell)</li>
+        <li>Game speed increases by 5-10% every 5 food items</li>
+        <li>P key pauses game, R restarts (with confirmation)</li>
+        <li>ESC opens menu</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Visual Details:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Canvas: 600x600px on desktop, fills width on mobile (max 500px)</li>
+        <li>Dark purple gradient background (#1a0b2e)</li>
+        <li>Grid lines: Subtle white (opacity 0.1)</li>
+        <li>Snake: Bright green (#00ff88) with glow effect</li>
+        <li>Food: Bright red-pink (#ff3d6e) with pulsing animation</li>
+        <li>Border: Glowing cyan border that pulses with game speed</li>
+      </ul>
+    </div>
+
+    <div class="annotation">
+      <strong>Performance:</strong>
+      <ul style="margin-left: 20px; margin-top: 8px;">
+        <li>Game loop runs at stable 60fps</li>
+        <li>Input latency < 100ms from keypress to movement</li>
+        <li>No visual stuttering or frame drops</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
